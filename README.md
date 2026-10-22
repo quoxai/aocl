@@ -1,5 +1,7 @@
 # AOCL Protocol: Agent Orchestration Control Layers
 
+![Quox project overview](docs/assets/readme-hero.png)
+
 | | |
 |---|---|
 | **Version** | 0.1 (Experimental) |
